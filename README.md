@@ -74,3 +74,29 @@ lib/
 5. (Opsional) Jalankan uji sederhana: `flutter test`
 
 > Catatan: data disimpan di memori, jadi akan kembali ke data contoh setiap aplikasi dijalankan ulang.
+
+##refleksi diri
+Lewat tugas ini saya belajar bahwa MVVM itu cara membagi aplikasi jadi tiga bagian supaya kodenya tidak campur aduk. Awalnya, semua kode MengBayar saya tulis dalam satu file main.dart yang panjang sekali dan setiap kali data berubah saya harus memanggil setState di banyak tempat. Setelah dibagi, tugasnya jelas yaitu Model untuk bentuk data, Repository untuk tambah, ubah dan hapus data, ViewModel untuk mengecek isian dan memberi tahu tampilan kalau data berubah, dan View hanya untuk menampilkan. Saya jadi lebih mudah mencari bagian kode yang ingin diubah.
+
+Jujur, bagian tersulit justru saat menjalankannya. Saya bingung memisahkan kode lama ke tiga bagian itu. Saya juga sempat kena error karena package provider belum terpasang, file gambar dan font belum ada serta aplikasi tidak mau jalan di Windows karena salah pilih, jadi saya pindah ke Chrome. Dari situ saya sadar membaca pesan error itu penting.
+
+Kedepannya saya ingin lebih paham cara kerja ViewModel dan mencoba menyimpan data supaya tidak hilang saat aplikasi ditutup.
+
+------------------------------------------------------------------
+# flutter_application_1
+
+A new Flutter project.
+
+## Getting Started
+
+This project is a starting point for a Flutter application.
+
+A few resources to get you started if this is your first Flutter project:
+
+- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
+- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
